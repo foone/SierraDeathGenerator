@@ -2989,6 +2989,7 @@ var generators={
 		'year':1991,
 		'gameinfo':'https://www.mobygames.com/game/genesis/zero-wing',
 		'added':'2018-02-23',
+		'updated':'2026-12-02'
 	},
 	'zyuranger':{
 		'title': 'Zyuranger',
