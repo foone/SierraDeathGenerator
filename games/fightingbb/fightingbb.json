@@ -1,71 +1,68 @@
 {
   "height": 8,
-  "origin":{
+  "origin": {
     "_comment": "this is for the original meme; other 2 are x:48, y:64  The values are half their pixel values, as the resolution appears to be doubled.",
     "x": 19,
     "y": 15
   },
   "case-fold": "upper",
+  "dynamic-size": {
+    "_comment": "Crop the 'original meme' type to its overlay (300x140, same as the thumbnail), where the other 2 types use the full blank image",
+    "w": "overlays.scene.name == 'Original meme' ? overlays.scene.w : baseImage.width",
+    "h": "overlays.scene.name == 'Original meme' ? overlays.scene.h : baseImage.height"
+  },
   "overlays": {
-      "scene": {
-        "x": 0,
-        "y": 0,
-        "title": "Type",
-        "default": "Original meme",
-        "options": {
-          "Original meme": {
-            "x": 0,
-            "y": 9,
-            "_comment": "Original image is 600x280 with 16x16 tiles",
-            "w": 300,
-            "h": 140,
-            "info": {
-              "x": 19,
-              "y": 15,
-              "height": 10,
-              "text": "SLEVE MCDICHAEL   WILLIE DUSTICE\nONSON SWEEMEY\tJEROMY GRIDE\nDARRYL ARCHIDELD  SCOTT DOURQUE\nANATOLI SMORIN    SHOWN FURCOTTE\nREY MCSRIFF\t  DEAN WESREY\nGLENALLEN MIXON   MIKE TRUK\nMARIO MERLWAIN    DWIGT RORTUGAL\nRAUL CHAMGERLAIN  TIM SANDAELE\nKEVIN NOGILNY\tKARL DANDLETON\nTONY SMEHRIK\t MIKE SERNANDEZ\nBOBSON DUGNUTT    TODD BUNZALEZ"
-            }
-          },
-          "NL All-Stars": {
-            "x": 0,
-            "y": 148,
-            "_comment": "Screenshots are effectively 720x540 with 17x17 tiles (w/bleedthrough...)",
-            "w": 325,
-            "h": 240,
-            "info": {
-              "x": 29,
-              "y": 29,
-              "height": 16,
-              "text": "NL ALL-STARS\n\nDWIGHT BLAVINE    RICK RTANTON\nWES NONDESI\t  OTIZ RANCHEZ\nSLEVE REDROSIAN   ANDY PMITH\nKERRY CARCIA\t TIM WAKEDIELD\nWALLY BALK\t   KEVIN KRINCE\nSALOMON ARMIER    JOHN RIAZZU\nPELE LODRIGUEZ    KIM SHARLESON\nTRACY SCARSTONE   BERNARD REWIS\nSCOTT LOBERT\t ELVIS CRUSHEL\nFRANK DAWERCHUK   JES BAKALUK"
-            }
-          },
-          "AL All-Stars": {
-            "x": 0,
-            "y": 148,
-            "w": 325,
-            "h": 240,
-            "info": {
-              "x": 29,
-              "y": 29,
-              "height": 16,
-              "text": "AL ALL-STARS\n\nMARIANO BRIEVE    JAKSON BYAKUN\nDOUG PERNANDEZ    ORESTES NARKIN\nMAROUIS LCHETTE   BRETT DOKSTRA\nOREL NULHOLLAND   JIM MILLIAMS\nJOHN ARMSTARONG   ORLANDO DWYNN\nMIBRE CHIPLEY\tDAVE GLARK\nGAETAN BAMPHOUS   JAY BESJARDINOS\nDIMITRI YSEDAERT  MARK RESCHYSHYN\nICK PLEURY\t   WIRRY LOBERTS\nTEO BALLOON\t  MOISES JIRAROI"
-            }
+    "scene": {
+      "x": 0,
+      "y": 0,
+      "title": "Type",
+      "default": "Original meme",
+      "options": {
+        "Original meme": {
+          "_comment": "Original image is 600x280 with 16x16 tiles",
+          "w": 300,
+          "h": 140,
+          "info": {
+            "x": 19,
+            "y": 15,
+            "height": 10,
+            "text": "SLEVE MCDICHAEL   WILLIE DUSTICE\nONSON SWEEMEY\tJEROMY GRIDE\nDARRYL ARCHIDELD  SCOTT DOURQUE\nANATOLI SMORIN    SHOWN FURCOTTE\nREY MCSRIFF\t  DEAN WESREY\nGLENALLEN MIXON   MIKE TRUK\nMARIO MERLWAIN    DWIGT RORTUGAL\nRAUL CHAMGERLAIN  TIM SANDAELE\nKEVIN NOGILNY\tKARL DANDLETON\nTONY SMEHRIK\t MIKE SERNANDEZ\nBOBSON DUGNUTT    TODD BUNZALEZ"
+          }
+        },
+        "NL All-Stars": {
+          "_comment": "Screenshots are effectively 720x540 with 17x17 tiles (w/bleedthrough...)",
+          "w": 325,
+          "h": 240,
+          "info": {
+            "x": 29,
+            "y": 29,
+            "height": 16,
+            "text": "NL ALL-STARS\n\nDWIGHT BLAVINE    RICK RTANTON\nWES NONDESI\t  OTIZ RANCHEZ\nSLEVE REDROSIAN   ANDY PMITH\nKERRY CARCIA\t TIM WAKEDIELD\nWALLY BALK\t   KEVIN KRINCE\nSALOMON ARMIER    JOHN RIAZZU\nPELE LODRIGUEZ    KIM SHARLESON\nTRACY SCARSTONE   BERNARD REWIS\nSCOTT LOBERT\t ELVIS CRUSHEL\nFRANK DAWERCHUK   JES BAKALUK"
+          }
+        },
+        "AL All-Stars": {
+          "w": 325,
+          "h": 240,
+          "info": {
+            "x": 29,
+            "y": 29,
+            "height": 16,
+            "text": "AL ALL-STARS\n\nMARIANO BRIEVE    JAKSON BYAKUN\nDOUG PERNANDEZ    ORESTES NARKIN\nMAROUIS LCHETTE   BRETT DOKSTRA\nOREL NULHOLLAND   JIM MILLIAMS\nJOHN ARMSTARONG   ORLANDO DWYNN\nMIBRE CHIPLEY\tDAVE GLARK\nGAETAN BAMPHOUS   JAY BESJARDINOS\nDIMITRI YSEDAERT  MARK RESCHYSHYN\nICK PLEURY\t   WIRRY LOBERTS\nTEO BALLOON\t  MOISES JIRAROI"
           }
         }
       }
-    },
-"hooks": {
+    }
+  },
+  "hooks": {
     "_comment": "code copied from finalfight1",
-		"font": "{let pos = overlays.scene.data.info;originx=pos.x;mainFont.y=pos.y;fontInfo['height']=pos.height}",
-		"change-scene": "{let txt = $('#sourcetext').val(); if(isAnyDefaultText(txt) || Object.values(fontInfo.overlays.scene.options).map(o=>o.info.text).includes(txt)){$('#sourcetext').val(overlays.scene.options[$(this).val()].info.text)}}"
-	},
-
+    "font": "{let pos = overlays.scene.data.info;originx=pos.x;mainFont.y=pos.y;fontInfo['height']=pos.height}",
+    "change-scene": "{let txt = $('#sourcetext').val(); if(isAnyDefaultText(txt) || Object.values(fontInfo.overlays.scene.options).map(o=>o.info.text).includes(txt)){$('#sourcetext').val(overlays.scene.options[$(this).val()].info.text)}}"
+  },
   "null-character": 32,
   "default": {
-      "w": 8,
-      "h": 8
+    "w": 8,
+    "h": 8
   },
-
   "9": {
     "x": 300,
     "y": 9,
@@ -80,130 +77,127 @@
   "39": {
     "x": 304
   },
-  "44": { 
+  "44": {
     "x": 312
   },
-  "45": { 
+  "45": {
     "x": 320
   },
-  "46": { 
+  "46": {
     "x": 328
   },
-  "47": { 
+  "47": {
     "x": 336
   },
-
-  "48": { 
+  "48": {
     "x": 0
   },
-  "49": { 
+  "49": {
     "x": 8
   },
-  "50": { 
+  "50": {
     "x": 16
   },
-  "51": { 
+  "51": {
     "x": 24
   },
-  "52": { 
+  "52": {
     "x": 32
   },
-  "53": { 
+  "53": {
     "x": 40
   },
-  "54": { 
+  "54": {
     "x": 48
   },
-  "55": { 
+  "55": {
     "x": 56
   },
-  "56": { 
+  "56": {
     "x": 64
   },
-  "57": { 
+  "57": {
     "x": 72
   },
-
-  "58" : {
+  "58": {
     "x": 288
   },
-
-  "65": { 
-    "x" : 80
+  "65": {
+    "x": 80
   },
-  "66": { 
-    "x" : 88
+  "66": {
+    "x": 88
   },
-  "67": { 
+  "67": {
     "x": 96
   },
-  "68": { 
+  "68": {
     "x": 104
   },
-  "69": { 
+  "69": {
     "x": 112
   },
   "70": {
     "x": 120
   },
-  "71": { 
+  "71": {
     "x": 128
   },
-  "72": { 
+  "72": {
     "x": 136
   },
-  "73": { 
+  "73": {
     "x": 144
   },
-  "74": { 
+  "74": {
     "x": 152
   },
-  "75": { 
+  "75": {
     "x": 160
   },
-  "76": { 
+  "76": {
     "x": 168
   },
-  "77": { 
+  "77": {
     "x": 176
   },
-  "78": { 
+  "78": {
     "x": 184
   },
-  "79": { 
+  "79": {
     "x": 192
   },
-  "80": { 
+  "80": {
     "x": 200
   },
-  "81": { 
+  "81": {
     "x": 208
   },
-  "82": { 
+  "82": {
     "x": 216
   },
-  "83": { 
+  "83": {
     "x": 224
   },
-  "84": { 
+  "84": {
     "x": 232
   },
-  "85": { 
-    "x":240
+  "85": {
+    "x": 240
   },
-  "86": { 
+  "86": {
     "x": 248
   },
-  "87": { 
+  "87": {
     "x": 256
   },
-  "88": { 
+  "88": {
     "x": 264
   },
-  "89": { 
+  "89": {
     "x": 272
   },
-  "90": { 
+  "90": {
     "x": 280
   },
   "169": {
