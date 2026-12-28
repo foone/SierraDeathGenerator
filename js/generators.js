@@ -911,7 +911,7 @@ var generators={
 		'platform':'snes',
 		'year':1994,
 		'gameinfo':'https://www.mobygames.com/game/mlbpa-baseball',
-		'added':'2025-12-31',
+		'added':'2026-12-28',
 		'_comment':'https://slate.com/technology/2020/04/mlbpa-baseball-nintendo-japan-player-names.html, https://web.archive.org/web/20200430155054/https://twitter.com/jane_c_hu/status/1253047948587368448'
 	},
 	'ff5':{
