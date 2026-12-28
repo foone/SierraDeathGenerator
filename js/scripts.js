@@ -294,6 +294,9 @@ class Snippet{
 					i+= Math.max(0, (matching_ligatures[0].length -1 ) - lig_chain) 
 				}
 			}
+			else {
+				console.log("Only 1 matching_ligature; info not changed");
+			}
 			var x=first(info.x, ligature_default.x, defaultInfo.x)
 			if(glitch){
 				x*=0.95
